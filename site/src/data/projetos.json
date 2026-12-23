@@ -19,6 +19,7 @@
     {
       "nome": "Futebol Tático",
       "descricao": "Prancheta tática com simulação de futebol em 2D, em HTML, CSS e JavaScript puro, sem build e sem dependências.",
+      "url": "https://fut-tatico.fghollmann12.workers.dev/",
       "repositorio": "https://github.com/FilipeGH03/fut-tatico",
       "plano": { "frentes": 5, "tarefas": 139, "decisoes": 71 },
       "atualizado": "2026-12-21"
