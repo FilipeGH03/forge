@@ -8,6 +8,20 @@
       "repositorio": "https://github.com/FilipeGH03/forge",
       "plano": { "frentes": 2, "tarefas": 11, "decisoes": 16 },
       "atualizado": "2026-10-28"
+    },
+    {
+      "nome": "Corrida Vetorial",
+      "descricao": "Jogo de corrida de carros controlados por vetores, com adversários guiados por uma rede neural treinada por neuroevolução. Feito em Go com Ebitengine.",
+      "repositorio": "https://github.com/FilipeGH03/vetorial-race",
+      "plano": { "frentes": 3, "tarefas": 40, "decisoes": 38 },
+      "atualizado": "2026-11-17"
+    },
+    {
+      "nome": "Futebol Tático",
+      "descricao": "Prancheta tática com simulação de futebol em 2D, em HTML, CSS e JavaScript puro, sem build e sem dependências.",
+      "repositorio": "https://github.com/FilipeGH03/fut-tatico",
+      "plano": { "frentes": 5, "tarefas": 139, "decisoes": 71 },
+      "atualizado": "2026-12-21"
     }
   ]
 }
