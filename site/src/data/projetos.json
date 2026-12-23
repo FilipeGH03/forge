@@ -1,5 +1,5 @@
 {
-  "sobre": "Projetos conduzidos com o forge, na seção \"Feito com forge\" da página inicial (D16). Escrito à mão: para entrar, uma entrada nova no fim da lista. url e repositorio são opcionais (um dos dois, pelo menos); os números são do plano na data de atualizado.",
+  "sobre": "Projetos conduzidos com o forge, na seção \"Feito com forge\" da página inicial (D16). Escrito à mão: para entrar, uma entrada nova no fim da lista. url e repositorio são opcionais (um dos dois, pelo menos), e imagem também (captura 16:9 em public/images/projetos/); os números são do plano na data de atualizado.",
   "projetos": [
     {
       "nome": "Site do forge",
@@ -13,6 +13,7 @@
       "nome": "Corrida Vetorial",
       "descricao": "Jogo de corrida de carros controlados por vetores, com adversários guiados por uma rede neural treinada por neuroevolução. Feito em Go com Ebitengine.",
       "repositorio": "https://github.com/FilipeGH03/vetorial-race",
+      "imagem": "/images/projetos/corrida-vetorial.png",
       "plano": { "frentes": 3, "tarefas": 40, "decisoes": 38 },
       "atualizado": "2026-11-17"
     },
@@ -21,6 +22,7 @@
       "descricao": "Prancheta tática com simulação de futebol em 2D, em HTML, CSS e JavaScript puro, sem build e sem dependências.",
       "url": "https://fut-tatico.fghollmann12.workers.dev/",
       "repositorio": "https://github.com/FilipeGH03/fut-tatico",
+      "imagem": "/images/projetos/futebol-tatico.png",
       "plano": { "frentes": 5, "tarefas": 139, "decisoes": 71 },
       "atualizado": "2026-12-21"
     }

@@ -161,8 +161,11 @@ const dataCurta = (iso: string) => new Date(`${iso}T12:00:00`).toLocaleDateStrin
       <ul class:list={['projetos', { 'projetos-um': projetos.length === 1 }]} role="list">
         {
           projetos.map((p) => (
-            <li class="projeto">
+            <li class:list={['projeto', { 'projeto-com-imagem': p.imagem }]}>
               <h3 class="projeto-nome">{p.nome}</h3>
+              {p.imagem && (
+                <img class="projeto-imagem" src={comBase(p.imagem)} alt={`Tela do ${p.nome}`} width="1280" height="720" loading="lazy" />
+              )}
               <p class="projeto-descricao">{p.descricao}</p>
               <p class="projeto-plano">
                 {numero(p.plano.frentes, 'frente', 'frentes')} · {numero(p.plano.tarefas, 'tarefa', 'tarefas')} ·{' '}

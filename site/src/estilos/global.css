@@ -1870,6 +1870,13 @@ main.vitrine {
   font-weight: 780;
 }
 
+.projeto-imagem {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--linha);
+}
+
 .projeto-descricao {
   max-width: 60ch;
 }
@@ -1916,6 +1923,20 @@ main.vitrine {
 
   .projeto-nome {
     grid-row: span 3;
+  }
+
+  .projeto-com-imagem .projeto-nome {
+    grid-row: auto;
+  }
+
+  .projeto-imagem {
+    grid-column: 1;
+    grid-row: 2 / span 3;
+    align-self: start;
+  }
+
+  .projeto-com-imagem p {
+    grid-column: 2;
   }
 }
 
